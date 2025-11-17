@@ -1,4 +1,5 @@
 from turtle import *
+from math import *
 import turtle
 
 t = turtle.Turtle()
@@ -10,9 +11,9 @@ r = int(input())   # радиус окружности
 x = int(input())   # x-координата точки
 y = int(input())   # y-координата точки
 
-t.penup()
+t.penup() # поднять перо
 t.goto(xc, yc)
-t.pendown()
+t.pendown()  # опустить перо
 t.circle(r)
 
 t.penup()
@@ -20,7 +21,7 @@ t.goto(x, y)
 t.pendown()
 t.dot()
 
-d = 0.5 ** ((x-xc)**2 + (y-yc)**2)
+d = sqrt((x-xc)**2 + (y-yc)**2)
 
 if d < r:
     print('Точка находится внутри окружности')
